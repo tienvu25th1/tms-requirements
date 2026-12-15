@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Tài liệu dự án & Hướng dẫn
+    url: https://github.com/tienvu25th1/tms-requirements/blob/main/README.md
+    about: Xem tổng quan yêu cầu hệ thống (TMS Requirements) trước khi tạo Issue mới.
